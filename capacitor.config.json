@@ -3,7 +3,7 @@
   "appName": "FamiNet",
   "webDir": "www",
   "server": {
-    "url": "YOUR_RAILWAY_URL_HERE",
+    "url": "https://faminet10-production.up.railway.app",
     "cleartext": true
   },
   "android": {
