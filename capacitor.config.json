@@ -1,0 +1,12 @@
+{
+  "appId": "com.family.faminet",
+  "appName": "FamiNet",
+  "webDir": "www",
+  "server": {
+    "url": "YOUR_RAILWAY_URL_HERE",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
